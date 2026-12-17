@@ -427,7 +427,7 @@ const AutomationCalculator: FC<AutmationCalculatorProps> = ({
       },
       isMoney: true,
     };
-    navigate(
+    void navigate(
       createUrl(Paths.jobExplorer.replace('/', ''), true, initialQueryParams),
     );
   };

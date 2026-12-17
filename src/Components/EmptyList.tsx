@@ -46,7 +46,7 @@ const EmptyList: FunctionComponent<Props> = ({
             variant={ButtonVariant.primary}
             aria-label={label}
             onClick={() => {
-              if (path) navigate(createUrl(path));
+              if (path) void navigate(createUrl(path));
               if (onButtonClick) onButtonClick();
             }}
           >
