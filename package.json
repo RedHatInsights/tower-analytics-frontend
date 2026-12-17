@@ -86,11 +86,13 @@
   "overrides": {
     "axios": "1.20.0",
     "source-map-js": "1.2.2",
-    "probe-image-size": "7.4.0",
+    "probe-image-size": "7.5.0",
     "follow-redirects": ">=1.16.0",
+    "geojson-vt": "npm:@maplibre/geojson-vt@6.1.1",
     "query-string": {
       "decode-uri-component": "0.5.0"
     },
-    "sanitize-html": ">=2.18.1"
+    "sanitize-html": ">=2.18.1",
+    "ws": "8.23.2"
   }
 }
