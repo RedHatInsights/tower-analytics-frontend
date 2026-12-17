@@ -76,7 +76,7 @@ const TableRow: FunctionComponent<Params> = ({
         task_action_id: [moduleId],
       },
     };
-    navigate(
+    void navigate(
       createUrl(
         'reports/' + paths.getDetails(slug).replace('/', ''),
         true,
@@ -102,7 +102,7 @@ const TableRow: FunctionComponent<Params> = ({
         quick_date_range: queryParams.quick_date_range,
       },
     };
-    navigate(
+    void navigate(
       createUrl(
         'reports/' + paths.getDetails(slug).replace('/', ''),
         true,

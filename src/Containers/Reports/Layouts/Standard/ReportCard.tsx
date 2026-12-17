@@ -87,7 +87,7 @@ const ReportCard: FunctionComponent<StandardProps> = ({
         quick_date_range: quickDateRange,
       },
     };
-    navigate(createUrl(`reports\\${slug}`, true, initialQueryParams));
+    void navigate(createUrl(`reports\\${slug}`, true, initialQueryParams));
   };
 
   useEffect(() => {

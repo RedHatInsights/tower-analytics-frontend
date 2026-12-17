@@ -40,7 +40,7 @@ module.exports = {
         'react-router-dom': {
           singleton: true,
           import: false,
-          version: '^6.3.0',
+          version: '^6.3.0 || ^7.18.3',
         },
       },
     ],
