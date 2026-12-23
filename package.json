@@ -92,7 +92,7 @@
     "query-string": {
       "decode-uri-component": "0.5.0"
     },
-    "sanitize-html": ">=2.18.1",
+    "sanitize-html": ">=2.19.0",
     "ws": "8.23.2"
   }
 }
